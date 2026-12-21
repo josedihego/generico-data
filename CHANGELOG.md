@@ -1,5 +1,6 @@
 # Histórico de atualizações
 
+- 2026-12: `lista_pmc_20261209_150724390.xlsx` (publicada pela CMED em 2026-12-09), lista do Farmácia Popular de 2026-08-31, release `data-2026-12-3562e720`, 27076 produtos.
 - 2026-11: `lista_pmc_20261109_111901662.xlsx` (publicada pela CMED em 2026-11-09), lista do Farmácia Popular de 2026-08-31, release `data-2026-11-f9984c02`, 26694 produtos.
 - 2026-11: `lista_pmc_20261109_111901661.xlsx` (publicada pela CMED em 2026-11-09), lista do Farmácia Popular de 2026-08-31, release `data-2026-11-6bca4b6c`, 26694 produtos.
 - 2026-11: `lista_pmc_20261109_111901660.xlsx` (publicada pela CMED em 2026-11-09), lista do Farmácia Popular de 2026-08-31, release `data-2026-11-9840b4af`, 26694 produtos.
