@@ -1,34 +1,34 @@
 {
   "manifest_version": 2,
   "key_id": "ed25519-4800bac27c6bf907",
-  "data_month": "2026-11",
-  "published_date": "2026-11-09",
+  "data_month": "2026-12",
+  "published_date": "2026-12-09",
   "db_schema_version": 1,
   "source": {
     "name": "CMED/Anvisa - Lista de preços de medicamentos (PMC)",
-    "file": "lista_pmc_20261109_111901662.xlsx",
-    "sha256": "de540611c5806d7a54f26c2b553b774d2b72ded5ad17491c3aeaaa3de1b45fb9",
+    "file": "lista_pmc_20261209_150724390.xlsx",
+    "sha256": "2ab07b25a3c13487314e83e02cfcd29eeb771b8ff6c93d12cae999fec9b56c8f",
     "page": "https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos"
   },
-  "release_tag": "data-2026-11-f9984c02",
+  "release_tag": "data-2026-12-3562e720",
   "full": {
-    "url": "https://github.com/josedihego/generico-data/releases/download/data-2026-11-f9984c02/generico-2026-11.sqlite.gz",
-    "size": 4332366,
-    "sha256": "75c1ecaa76b4a72ac35875449ceee66744bdea515e1a0d6cdb1c9bdfba969af3",
-    "uncompressed_size": 16420864,
-    "uncompressed_sha256": "35d46119f53bd5b95a03771ac0f916fc681a64be695ae54cda2b5126938ed19d",
-    "content_sha256": "ef60b9beb4c443d20b0b54a56e405d4fbba444963a1786b464a3f86c3ed8f038"
+    "url": "https://github.com/josedihego/generico-data/releases/download/data-2026-12-3562e720/generico-2026-12.sqlite.gz",
+    "size": 4385492,
+    "sha256": "dec6516aa6465c46072c38f4b9ccfd780aea4db234365ff45a1bde54bc9f5a10",
+    "uncompressed_size": 16625664,
+    "uncompressed_sha256": "e3099d9e874caf322ed23c948c7b4e555c0a21662de6f50d07230626c8a345b7",
+    "content_sha256": "9d0e0474bbd72680e97acf472eb892cc635dd627bb40068973fd64a95a81b5ba"
   },
   "diffs": [
     {
-      "base_content_sha256": "0d79d4759ffed729e766279fce8d1d9f52833ad85f7fa2b51abc639a8bdb848e",
-      "url": "https://github.com/josedihego/generico-data/releases/download/data-2026-11-f9984c02/diff-2026-11-f9984c02.json.gz",
-      "size": 575,
-      "sha256": "409bf88a75ed465091c425bc7418e745e0450737c26891666bfe06f1f6834b60"
+      "base_content_sha256": "ef60b9beb4c443d20b0b54a56e405d4fbba444963a1786b464a3f86c3ed8f038",
+      "url": "https://github.com/josedihego/generico-data/releases/download/data-2026-12-3562e720/diff-2026-12-3562e720.json.gz",
+      "size": 59564,
+      "sha256": "b0b8b0c5526efaad51261a441def668cdc196c48c282cca05b0b98430dda3b42"
     }
   ],
   "icms_states": {
-    "url": "https://github.com/josedihego/generico-data/releases/download/data-2026-11-f9984c02/icms_states.json",
+    "url": "https://github.com/josedihego/generico-data/releases/download/data-2026-12-3562e720/icms_states.json",
     "size": 20901,
     "sha256": "3cf87ffdc24d0926079d77809d7dcdc93a2d6798417c763ef435ff9faeb11b31"
   }
